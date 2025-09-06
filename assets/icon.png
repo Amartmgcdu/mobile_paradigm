@@ -1,0 +1,6 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" fill="#4A90E2"/>
+  <circle cx="512" cy="400" r="120" fill="white"/>
+  <rect x="412" y="520" width="200" height="80" rx="40" fill="white"/>
+  <text x="512" y="720" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="48" font-weight="bold">IT Support</text>
+</svg>

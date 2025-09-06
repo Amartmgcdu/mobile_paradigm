@@ -1,0 +1,7 @@
+<svg width="1242" height="2688" viewBox="0 0 1242 2688" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1242" height="2688" fill="#ffffff"/>
+  <circle cx="621" cy="1200" r="150" fill="#4A90E2"/>
+  <rect x="471" y="1350" width="300" height="100" rx="50" fill="#4A90E2"/>
+  <text x="621" y="1550" text-anchor="middle" fill="#4A90E2" font-family="Arial, sans-serif" font-size="64" font-weight="bold">Mobile Paradigm</text>
+  <text x="621" y="1620" text-anchor="middle" fill="#666666" font-family="Arial, sans-serif" font-size="32">IT Support App</text>
+</svg>
